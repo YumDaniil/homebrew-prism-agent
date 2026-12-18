@@ -1,6 +1,6 @@
 cask "prism-agent" do
-  version "0.1.11.21,build-327"
-  sha256 "aeaad8af20687047d21a17acf61ee0d65afb7b00e7b247ee3306da5becf147f8"
+  version "0.1.11.22,build-328"
+  sha256 "258001c9e7188765d6eb24145bd4f1292ca5937708fd1856e30f5191d19b96ad"
 
   url "https://github.com/YumDaniil/prism-agent/releases/download/#{version.csv.second}/Prism-Agent-#{version.csv.first}-#{version.csv.second.delete('-')}-macos.zip"
   name "Prism Agent"
