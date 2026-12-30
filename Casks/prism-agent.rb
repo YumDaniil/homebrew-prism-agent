@@ -1,8 +1,8 @@
 cask "prism-agent" do
-  version "0.1.11.31,build-337"
-  sha256 "436d5bc707099a6143f9813dd1acf1d8300e3767cfc871bfa8d6f7ce4a7cd26d"
+  version "0.1.12.1,build-338"
+  sha256 "ea2c0d9564b2b5f6503abc9516104c897c76588858344ad43859f6382f79d25b"
 
-  url "https://github.com/YumDaniil/prism-agent/releases/download/#{version.csv.second}/Prism-Agent-#{version.csv.first}-#{version.csv.second.delete('-')}-macos.zip"
+  url "https://github.com/YumDaniil/prism-agent/releases/download/#{version.csv.second}/Prism-Agent-#{version.csv.first}-macos.zip"
   name "Prism Agent"
   desc "AI-ассистент для macOS: режимы, инструменты, память чата"
   homepage "https://github.com/YumDaniil/prism-agent"
